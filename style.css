@@ -1,0 +1,19 @@
+html{
+    background-color: black;
+}
+.img{
+    border:5px solid white;
+    width: 700px; 
+    margin-top: 50px;
+}
+    
+.poster{
+    width: 50%;
+    font-family: "Libre Baskerville";
+    color:white;
+    text-align: center;
+    margin-left: 25%;
+}
+h1{
+    text-transform: uppercase;
+}
